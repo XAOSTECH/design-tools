@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" 
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="4120" height="3060" 
+     viewBox="0 0 4120 3060">
+  <defs>
+    <radialGradient id="leafGradient">
+      <stop offset="0%" style="stop-color:#22c55e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16a34a;stop-opacity:0.8" />
+    </radialGradient>
+    <radialGradient id="mergeGradient">
+      <stop offset="0%" style="stop-color:#a78bfa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:0.8" />
+    </radialGradient>
+    <radialGradient id="forkGradient">
+      <stop offset="0%" style="stop-color:#fb923c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ea580c;stop-opacity:0.8" />
+    </radialGradient>
+    <radialGradient id="tagGradient">
+      <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0284c7;stop-opacity:0.8" />
+    </radialGradient>
+    <style>
+      .branch-line { stroke: #64748b; stroke-width: 2; fill: none; opacity: 0.7; }
+      .trunk-line { stroke: #22c55e; stroke-width: 2.5; fill: none; opacity: 0.6; }
+      .commit-leaf { cursor: pointer; }
+      .commit-leaf:hover { filter: brightness(1.5); }
+      .branch-label { font-family: sans-serif; font-size: 12px; font-weight: bold; fill: #0f172a; }
+    </style>
+  </defs>
+  
+  <rect width="4120" height="3060" fill="#f8fafc"/>
+  <defs>
+    <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#e2e8f0" stroke-width="0.5" opacity="0.3"/>
+    </pattern>
+  </defs>
+  <rect width="4120" height="3060" fill="url(#grid)"/>
+  
+  <!-- Branch connection lines -->
+  <g id="branches">
+    <line class="trunk-line" x1="600" y1="60" x2="600" y2="260"/>
+    <path class="branch-line" d="M 720 100 C 720 164, 600 196, 600 260"/>
+    <path class="branch-line" d="M 480 180 C 480 228, 600 252, 600 300"/>
+    <line class="trunk-line" x1="600" y1="260" x2="600" y2="300"/>
+    <line class="trunk-line" x1="600" y1="300" x2="600" y2="340"/>
+    <line class="trunk-line" x1="600" y1="340" x2="600" y2="540"/>
+    <path class="branch-line" d="M 840 380 C 840 460, 600 500, 600 580"/>
+    <path class="branch-line" d="M 360 460 C 360 508, 600 532, 600 580"/>
+    <line class="trunk-line" x1="600" y1="540" x2="600" y2="580"/>
+    <line class="trunk-line" x1="600" y1="580" x2="600" y2="700"/>
+    <path class="branch-line" d="M 960 620 C 960 732, 600 788, 600 900"/>
+    <line class="trunk-line" x1="600" y1="700" x2="600" y2="900"/>
+    <path class="branch-line" d="M 240 740 C 240 772, 1080 788, 1080 820"/>
+    <path class="branch-line" d="M 1080 820 C 1080 868, 600 892, 600 940"/>
+    <line class="trunk-line" x1="600" y1="900" x2="600" y2="940"/>
+    <line class="trunk-line" x1="600" y1="940" x2="600" y2="980"/>
+    <line class="trunk-line" x1="600" y1="980" x2="600" y2="2940"/>
+    <path class="branch-line" d="M 120 1020 C 120 1052, 1200 1068, 1200 1100"/>
+    <path class="branch-line" d="M 1200 1100 C 1200 1164, 1320 1196, 1320 1260"/>
+    <path class="branch-line" d="M 1200 1100 C 1200 1132, 0 1148, 0 1180"/>
+    <path class="branch-line" d="M 0 1180 C 0 1212, 1320 1228, 1320 1260"/>
+    <path class="branch-line" d="M 1320 1260 C 1320 1292, -120 1308, -120 1340"/>
+    <path class="branch-line" d="M -120 1340 C -120 1372, 1440 1388, 1440 1420"/>
+    <path class="branch-line" d="M -120 1340 C -120 1404, -240 1436, -240 1500"/>
+    <path class="branch-line" d="M 1440 1420 C 1440 1484, 1560 1516, 1560 1580"/>
+    <path class="branch-line" d="M -240 1500 C -240 1532, 1560 1548, 1560 1580"/>
+    <path class="branch-line" d="M 1560 1580 C 1560 1644, 1680 1676, 1680 1740"/>
+    <path class="branch-line" d="M 1560 1580 C 1560 1612, -360 1628, -360 1660"/>
+    <path class="branch-line" d="M -360 1660 C -360 1692, 1680 1708, 1680 1740"/>
+    <path class="branch-line" d="M 1680 1740 C 1680 1804, 1800 1836, 1800 1900"/>
+    <path class="branch-line" d="M 1680 1740 C 1680 1772, -480 1788, -480 1820"/>
+    <path class="branch-line" d="M -480 1820 C -480 1852, 1800 1868, 1800 1900"/>
+    <path class="branch-line" d="M 1800 1900 C 1800 1932, -600 1948, -600 1980"/>
+    <path class="branch-line" d="M -600 1980 C -600 2012, 1920 2028, 1920 2060"/>
+    <path class="branch-line" d="M 1920 2060 C 1920 2124, 2040 2156, 2040 2220"/>
+    <path class="branch-line" d="M 1920 2060 C 1920 2092, -720 2108, -720 2140"/>
+    <path class="branch-line" d="M -720 2140 C -720 2172, 2040 2188, 2040 2220"/>
+    <path class="branch-line" d="M 2040 2220 C 2040 2252, -840 2268, -840 2300"/>
+    <path class="branch-line" d="M -840 2300 C -840 2332, 2160 2348, 2160 2380"/>
+    <path class="branch-line" d="M 2160 2380 C 2160 2412, -960 2428, -960 2460"/>
+    <path class="branch-line" d="M -960 2460 C -960 2492, 2280 2508, 2280 2540"/>
+    <path class="branch-line" d="M -960 2460 C -960 2524, -1080 2556, -1080 2620"/>
+    <path class="branch-line" d="M 2280 2540 C 2280 2604, 2400 2636, 2400 2700"/>
+    <path class="branch-line" d="M -1080 2620 C -1080 2652, 2400 2668, 2400 2700"/>
+    <path class="branch-line" d="M 2400 2700 C 2400 2732, -1200 2748, -1200 2780"/>
+    <path class="branch-line" d="M -1200 2780 C -1200 2812, 2520 2828, 2520 2860"/>
+    <path class="branch-line" d="M 2520 2860 C 2520 2892, 600 2908, 600 2940"/>
+  </g>
+  <!-- Commit nodes -->
+  <g id="commits">
+    <circle class="commit-leaf" cx="600" cy="60" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>f34d5bd: chore(workflows): update source-resolved action dependencies chore(workflows): update source-resolved action dependencies</title></circle>
+    <circle class="commit-leaf" cx="720" cy="100" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>5507a14: chore(workflows): update source-resolved action dependencies chore(workflows): update source-resolved action dependencies</title></circle>
+    <circle class="commit-leaf" cx="480" cy="180" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>ab8f49b: chore: humanise hard-wrapped comments and prose chore: humanise hard-wrapped comments and prose</title></circle>
+    <circle class="commit-leaf" cx="600" cy="260" r="9" fill="url(#forkGradient)" stroke="#ea580c" stroke-width="1.5"><title>f344e25: chore: humanise hard-wrapped comments and prose chore: humanise hard-wrapped comments and prose</title></circle>
+    <circle class="commit-leaf" cx="600" cy="300" r="9" fill="url(#tagGradient)" stroke="#0284c7" stroke-width="1.5"><title>43a8268: chore: update CHANGELOG for v0.1.1 (re-release)</title></circle>
+    <circle class="commit-leaf" cx="600" cy="340" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>476c469: chore: update 2 submodule(s) to latest chore: update 2 submodule(s) to latest</title></circle>
+    <circle class="commit-leaf" cx="840" cy="380" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>fe96bc4: chore: update 2 submodule(s) to latest chore: update 2 submodule(s) to latest</title></circle>
+    <circle class="commit-leaf" cx="360" cy="460" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>d85eaf0: chore: humanise hard-wrapped comments and prose chore: humanise hard-wrapped comments and prose</title></circle>
+    <circle class="commit-leaf" cx="600" cy="540" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>80e4212: chore: humanise hard-wrapped comments and prose chore: humanise hard-wrapped comments and prose</title></circle>
+    <circle class="commit-leaf" cx="600" cy="580" r="9" fill="url(#forkGradient)" stroke="#ea580c" stroke-width="1.5"><title>d22f9ac: chore(dc-init): load workflows,actions,docs</title></circle>
+    <circle class="commit-leaf" cx="960" cy="620" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>2020c6f: chore(workflows): update source-resolved action dependencies</title></circle>
+    <circle class="commit-leaf" cx="600" cy="700" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>4d53551: chore(workflows): update source-resolved action dependencies</title></circle>
+    <circle class="commit-leaf" cx="240" cy="740" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>fadafb5: chore(workflows): update source-resolved action dependencies</title></circle>
+    <circle class="commit-leaf" cx="1080" cy="820" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>c690a1d: chore(dc-init): update workflows,actions</title></circle>
+    <circle class="commit-leaf" cx="600" cy="900" r="9" fill="url(#forkGradient)" stroke="#ea580c" stroke-width="1.5"><title>3f0051d: chore(dc-init): update workflows,actions</title></circle>
+    <circle class="commit-leaf" cx="600" cy="940" r="9" fill="url(#forkGradient)" stroke="#ea580c" stroke-width="1.5"><title>03885e1: chore: update CHANGELOG for v0.1.1 (re-release)</title></circle>
+    <g class="commit-leaf"><rect x="591" y="971" width="18" height="18" rx="3" transform="rotate(45 600 980)" fill="#475569" stroke="#cbd5e1" stroke-width="1.5"/><text x="600" y="984" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#f8fafc">25</text><title>25 commits</title></g>
+    <circle class="commit-leaf" cx="120" cy="1020" r="6" fill="url(#tagGradient)" stroke="#0284c7" stroke-width="1.5"><title>75c4cd3: chore: update CHANGELOG for v0.1.0 (re-release)</title></circle>
+    <circle class="commit-leaf" cx="1200" cy="1100" r="10" fill="url(#mergeGradient)" stroke="#7c3aed" stroke-width="1.5"><title>69eba48: Merge pull request #6 from XAOSTECH:chore/update-submodules-20260420-033219</title></circle>
+    <circle class="commit-leaf" cx="0" cy="1180" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>25170bd: chore: update 1 submodule(s) to latest</title></circle>
+    <circle class="commit-leaf" cx="1320" cy="1260" r="9" fill="url(#forkGradient)" stroke="#ea580c" stroke-width="1.5"><title>1fc9358: chore: update git tree visualisation</title></circle>
+    <circle class="commit-leaf" cx="-120" cy="1340" r="10" fill="url(#mergeGradient)" stroke="#7c3aed" stroke-width="1.5"><title>64b5ad9: Merge pull request #5 from XAOSTECH:chore/update-submodules-20260406-032120</title></circle>
+    <circle class="commit-leaf" cx="1440" cy="1420" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>be810bf: chore: update CHANGELOG for v0.1.0 (re-release)</title></circle>
+    <circle class="commit-leaf" cx="-240" cy="1500" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>f75b2d7: chore: update 1 submodule(s) to latest</title></circle>
+    <circle class="commit-leaf" cx="1560" cy="1580" r="10" fill="url(#mergeGradient)" stroke="#7c3aed" stroke-width="1.5"><title>192a282: Merge pull request #4 from XAOSTECH:anglicise/20260401-021212</title></circle>
+    <circle class="commit-leaf" cx="-360" cy="1660" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>a422b39: chore: convert American spellings to British English</title></circle>
+    <circle class="commit-leaf" cx="1680" cy="1740" r="10" fill="url(#mergeGradient)" stroke="#7c3aed" stroke-width="1.5"><title>afc97fc: Merge pull request #3 from XAOSTECH:chore/update-submodules-20260330-031919</title></circle>
+    <circle class="commit-leaf" cx="-480" cy="1820" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>40a2495: chore: update 1 submodule(s) to latest</title></circle>
+    <circle class="commit-leaf" cx="1800" cy="1900" r="9" fill="url(#forkGradient)" stroke="#ea580c" stroke-width="1.5"><title>7926d8e: chore(dc-init): load workflows,actions</title></circle>
+    <g class="commit-leaf"><rect x="-609" y="1971" width="18" height="18" rx="3" transform="rotate(45 -600 1980)" fill="#475569" stroke="#cbd5e1" stroke-width="1.5"/><text x="-600" y="1984" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#f8fafc">3</text><title>3 commits</title></g>
+    <circle class="commit-leaf" cx="1920" cy="2060" r="10" fill="url(#mergeGradient)" stroke="#7c3aed" stroke-width="1.5"><title>e1f6b8e: Merge pull request #2 from XAOSTECH:chore/update-submodules-20260321-204419</title></circle>
+    <circle class="commit-leaf" cx="-720" cy="2140" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>f0fb49f: chore: update 1 submodule(s) to latest</title></circle>
+    <circle class="commit-leaf" cx="2040" cy="2220" r="9" fill="url(#forkGradient)" stroke="#ea580c" stroke-width="1.5"><title>54e9327: chore(dc-init): update workflows + pin design-flows</title></circle>
+    <circle class="commit-leaf" cx="-840" cy="2300" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>4c66e66: chore: vsGen + pin design-flows</title></circle>
+    <circle class="commit-leaf" cx="2160" cy="2380" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>f30f18c: chore: update git tree visualisation</title></circle>
+    <circle class="commit-leaf" cx="-960" cy="2460" r="10" fill="url(#mergeGradient)" stroke="#7c3aed" stroke-width="1.5"><title>3a417b7: Merge pull request #1 from XAOSTECH:chore/update-submodules-20260321-190402</title></circle>
+    <circle class="commit-leaf" cx="2280" cy="2540" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>d898ec6: chore: update git tree visualisation</title></circle>
+    <circle class="commit-leaf" cx="-1080" cy="2620" r="6" fill="url(#leafGradient)" stroke="#16a34a" stroke-width="1.5"><title>152772c: chore: update 1 submodule(s) to latest</title></circle>
+    <circle class="commit-leaf" cx="2400" cy="2700" r="9" fill="url(#forkGradient)" stroke="#ea580c" stroke-width="1.5"><title>5e9aa68: chore(dc-contain): update container config</title></circle>
+    <g class="commit-leaf"><rect x="-1209" y="2771" width="18" height="18" rx="3" transform="rotate(45 -1200 2780)" fill="#475569" stroke="#cbd5e1" stroke-width="1.5"/><text x="-1200" y="2784" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#f8fafc">6</text><title>6 commits</title></g>
+    <circle class="commit-leaf" cx="2520" cy="2860" r="6" fill="url(#tagGradient)" stroke="#0284c7" stroke-width="1.5"><title>c3b6948: chore: update CHANGELOG for v0.0.1</title></circle>
+    <circle class="commit-leaf" cx="600" cy="2940" r="9" fill="url(#forkGradient)" stroke="#ea580c" stroke-width="1.5"><title>36f7d0e: init + dc-init</title></circle>
+  </g>
+  
+  <!-- Legend -->
+  <g id="legend" transform="translate(20, 20)">
+    <rect width="200" height="110" fill="white" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+    <circle cx="20" cy="25" r="5" fill="url(#leafGradient)" stroke="#16a34a"/>
+    <text x="32" y="30" class="branch-label" font-size="12">Regular Commit</text>
+    <circle cx="20" cy="50" r="6" fill="url(#mergeGradient)" stroke="#7c3aed"/>
+    <text x="32" y="55" class="branch-label" font-size="12">Merge Commit</text>
+    <circle cx="20" cy="75" r="6" fill="url(#forkGradient)" stroke="#ea580c"/>
+    <text x="32" y="80" class="branch-label" font-size="12">Fork Point</text>
+    <circle cx="20" cy="100" r="6" fill="url(#tagGradient)" stroke="#0284c7"/>
+    <text x="32" y="105" class="branch-label" font-size="12">Tagged</text>
+  </g>
+  
+  <!-- Repository info -->
+  <g id="info" transform="translate(20, 3020)">
+    <text x="0" y="0" class="branch-label" font-size="12" fill="#666">
+      Repository: design-tools
+    </text>
+    <text x="0" y="20" class="branch-label" font-size="10" fill="#999">
+      Generated: 2026-12-21 04:59:43 UTC
+    </text>
+  </g>
+</svg>
